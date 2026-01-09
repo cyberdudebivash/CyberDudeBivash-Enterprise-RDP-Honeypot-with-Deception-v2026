@@ -8,7 +8,7 @@ This project is part of the **CyberDudeBivash Top 10 Cybersecurity Tools of 2026
 
 ---
 
-## 🔥 Why This Matters in 2026
+##  Why This Matters in 2026
 
 RDP remains one of the **top initial access vectors** for:
 - Ransomware operators
@@ -21,7 +21,7 @@ This honeypot turns those scans into **defender intelligence**.
 
 ---
 
-## 🧠 Key Features (Free Open-Source MVP)
+##  Key Features (Free Open-Source MVP)
 
 - **Fake RDP Listener** (No real RDP stack, no system exposure)
 - **High-Interaction Deception**
@@ -44,21 +44,21 @@ This honeypot turns those scans into **defender intelligence**.
 
 ---
 
-## 🧪 What This Is (and Is NOT)
+##  What This Is (and Is NOT)
 
-✅ This IS:
+ This IS:
 - A deception and intelligence honeypot
 - A safe RDP simulation
 - A research and blue-team defensive tool
 
-❌ This is NOT:
+ This is NOT:
 - A real Windows RDP implementation
 - A hacking tool
 - A backdoor or malware
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Requirements
 - Python 3.11+
@@ -68,9 +68,9 @@ Install dependencies:
 pip install -r requirements.txt
 
 
-🚀 Usage
+ Usage
 
-⚠️ Deploy only on systems/networks you own or have explicit authorization to monitor.
+ Deploy only on systems/networks you own or have explicit authorization to monitor.
 
 Run the honeypot:
 
@@ -91,7 +91,7 @@ rdp_honeypot_report.json
 
 rdp_honeypot_report.html
 
-📊 Output & Reports
+ Output & Reports
 JSON Report
 
 Designed for:
@@ -112,7 +112,7 @@ Incident response reviews
 
 Management visibility
 
-🔮 Pro / Enterprise Roadmap
+ Pro / Enterprise Roadmap
 
 Upcoming Pro features:
 
@@ -128,10 +128,10 @@ Multi-node honeypot grid
 
 Long-term attacker profiling
 
-📧 Pro / Enterprise inquiries:
+ Pro / Enterprise inquiries:
 iambivash@cyberdudebivash.com
 
-⚠️ Ethical Use Disclaimer
+ Ethical Use Disclaimer
 
 This tool is intended strictly for authorized security research, defensive monitoring, and red-team simulation.
 
@@ -143,7 +143,7 @@ Have explicit written permission to deploy this tool
 
 Unauthorized deployment may be illegal.
 
-🤝 Contributing
+ Contributing
 
 Contributions are welcome:
 
@@ -157,7 +157,7 @@ Testing
 
 Please submit pull requests via GitHub.
 
-🛡️ About CyberDudeBivash
+ About CyberDudeBivash
 
 CyberDudeBivash builds real-world cybersecurity tools focused on:
 
@@ -169,13 +169,14 @@ SOC Automation
 
 Deception Engineering
 
-🌐 https://github.com/cyberdudebivash
+ https://github.com/cyberdudebivash
 
-📖 Blogs:
+ Blogs:
 
 https://cyberbivash.blogspot.com
 
 https://cyberdudebivash-news.blogspot.com
 
 Your Cybersecurity Sentinel 
+
 © 2026 CyberDudeBivash Pvt. Ltd.
